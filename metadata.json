@@ -1,0 +1,7 @@
+{
+  "name": "宠友 - 北京流浪动物领养平台",
+  "description": "一个致力于为流浪动物寻找温暖家园的公益领养平台，提供宠物展示、领养申请管理及志愿者服务。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
